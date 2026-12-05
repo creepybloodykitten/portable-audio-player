@@ -1,0 +1,4 @@
+sdk/
+out/
+*.img
+*.img.xz
