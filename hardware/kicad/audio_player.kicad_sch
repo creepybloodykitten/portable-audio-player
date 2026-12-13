@@ -6484,7 +6484,7 @@
 		)
 		(uuid "56d1cba1-aec7-4066-b921-6cb8037e52cb")
 	)
-	(label "adc_xsmt"
+	(label "dac_xsmt"
 		(at 313.69 111.76 180)
 		(effects
 			(font
@@ -6694,7 +6694,7 @@
 		)
 		(uuid "be874394-a091-4a86-b742-e0b309f4133e")
 	)
-	(label "adc_xsmt"
+	(label "dac_xsmt"
 		(at 118.11 152.4 180)
 		(effects
 			(font
